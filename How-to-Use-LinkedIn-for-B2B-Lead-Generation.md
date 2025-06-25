@@ -6,7 +6,7 @@ What makes LinkedIn different from cold outreach or paid ads is its built-in con
 
 This isn’t about becoming an influencer or posting every day. It’s about using the platform intentionally, so the right people start paying attention before you even reach out.
 
-How to Use LinkedIn for B2B Lead Generation Effectively
+**How to Use LinkedIn for B2B Lead Generation Effectively**
 
 Before you message someone or comment on their post, they will usually click on your name. That’s your moment.
 
@@ -16,7 +16,7 @@ Even small improvements make a difference. According to LinkedIn, profiles that 
 
 We work with clients to sharpen their presence not just to look better, but to signal relevance to the people they want to engage.
 
-Use LinkedIn Sales Navigator for Smart Prospecting
+**Use LinkedIn Sales Navigator for Smart Prospecting**
 
 [LinkedIn Sales Navigator](https://marketjoy.com/) isn’t just a search filter. It’s a research tool.
 
