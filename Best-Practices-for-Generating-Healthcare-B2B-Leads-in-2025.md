@@ -1,6 +1,6 @@
 The healthcare industry is rapidly evolving, driven by new technologies, stricter compliance regulations, and changing patient needs. For companies selling to hospitals, clinics, and healthcare providers, generating [quality B2B leads](https://marketjoy.com/sales-qualified-leads-future-of-b2b-lead-generation/) is more challenging than ever. 
 
-**Get Free Strategy Call [https://marketjoy.com/contact-us/]**
+**Get Free Strategy Call [[[text](https://marketjoy.com/contact-us/)](https://marketjoy.com/contact-us/)]**
 
 At MarketJoy, we’ve helped healthcare organizations and vendors connect with the right decision-makers from hospital administrators to medical procurement officers through verified, compliant lead generation. In this blog, we’ll share the best practices for generating healthcare B2B leads in 2025. 
 
